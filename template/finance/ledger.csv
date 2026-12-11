@@ -1,0 +1,4 @@
+date,type,category,counterparty,amount,currency,tax_reserve_pct,notes
+2026-01-15,income,consulting,Client A,2250.00,USD,25,Phase 1 deposit
+2026-01-20,expense,software,Hosting Provider,-45.00,USD,0,Monthly staging server
+2026-02-02,income,consulting,Client A,2250.00,USD,25,Phase 1 completion
